@@ -1,5 +1,5 @@
 
-```markdown
+
 # 🥗 Nutrilyzer AI: Seasonal Healthy Meal API
 
 [English Version](#-nutrilyzer-ai-seasonal-healthy-meal-api) | [Versão em Português](#-nutrilyzer-ai-api-de-planejamento-alimentar-sazonal)
